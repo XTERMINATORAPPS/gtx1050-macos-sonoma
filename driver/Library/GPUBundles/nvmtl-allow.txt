@@ -1,0 +1,2 @@
+# Programs that get the GTX 1050 from Metal, one name per line.
+WindowServer

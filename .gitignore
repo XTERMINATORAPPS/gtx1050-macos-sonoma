@@ -1,0 +1,14 @@
+.DS_Store
+._*
+build/
+*-report.txt
+fps.txt
+*.rom
+# fetched by driver/get-plugin.sh, not ours to publish
+driver/Library/GPUBundles/NVMTLDriver.bundle/Contents/Info.plist
+driver/Library/GPUBundles/NVMTLDriver.bundle/Contents/MacOS/NVMTLDriver
+driver/Library/GPUBundles/NVMTLDriver.bundle/Contents/MacOS/nvmtl-air-dis
+driver/Library/GPUBundles/NVMTLDriver.bundle/Contents/MacOS/*.dylib
+driver/Library/GPUBundles/nvmtl/libnvmtl_osver.dylib
+driver/Library/GPUBundles/nvmtl/nvrm610.conf
+driver/Library/GPUBundles/nvmtl/nvk_icd.json
